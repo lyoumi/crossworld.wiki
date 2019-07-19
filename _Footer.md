@@ -1,1 +1,0 @@
-**CROSSWORLD - text RPG**
