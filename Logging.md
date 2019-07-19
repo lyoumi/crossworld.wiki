@@ -1,0 +1,1 @@
+Every application should have a good logging, e.g. every incoming/outgoing request/response should be logged correctly. After investigation decided to implement logging filters which log every request/response from/to user/microservice.
